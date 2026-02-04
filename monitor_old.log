@@ -1,0 +1,7 @@
+2026-02-04T18:05:58Z | staging | OK | disk_usage=55.31% | user=sucho14 | uptime=uptime: illegal option -- p
+usage: uptime
+2026-02-04T18:07:33Z | staging | WARNING | disk_usage=55.32% | user=sucho14 | uptime=uptime: illegal option -- p
+usage: uptime
+2026-02-04T18:23:37Z | staging | WARNING | disk_usage=55.28% | user=sucho14 | uptime=uptime: illegal option -- p
+usage: uptime
+2026-02-04T20:02:57Z | staging | WARNING | disk_usage=55.27% | user=sucho14 | uptime=15:02  up 20 days,  1:22, 2 users, load averages: 2.34 2.01 1.85

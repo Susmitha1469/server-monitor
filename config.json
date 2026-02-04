@@ -1,0 +1,6 @@
+{
+  "disk_usage_warning_threshold": 80,
+  "environment": "staging",
+  "log_file": "monitor.log",
+  "disk_path": "/"
+}
